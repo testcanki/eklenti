@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Altyazı Paneli</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app__header">
+        <div>
+          <h1>AI Altyazı</h1>
+          <p>Premiere Pro için hızlı, kaliteli altyazı üretimi</p>
+        </div>
+        <span class="badge" id="licenseBadge">Lisans kontrol ediliyor</span>
+      </header>
+
+      <section class="card">
+        <h2>Lisans Yönetimi</h2>
+        <p class="muted">
+          30 günlük deneme veya 1 yıllık lisansla sınırsız kullanım.
+        </p>
+        <div class="field">
+          <label for="licenseKey">Lisans Anahtarı</label>
+          <input id="licenseKey" type="text" placeholder="XXXX-XXXX-XXXX" />
+        </div>
+        <div class="license-actions">
+          <button class="btn btn--primary" id="activateTrial">30 Gün Deneme Başlat</button>
+          <button class="btn" id="activateYear">1 Yıl Lisans Aktif Et</button>
+        </div>
+        <button class="btn btn--ghost" id="checkLicense">Lisans Durumunu Kontrol Et</button>
+        <div class="status" id="licenseStatus"></div>
+      </section>
+
+      <section class="card">
+        <h2>Altyazı Üretimi</h2>
+        <p class="muted">
+          Seçili sekansın sesini analiz ederek zaman kodlu altyazı üretir.
+        </p>
+        <div class="field">
+          <label for="language">Dil</label>
+          <select id="language">
+            <option value="tr">Türkçe</option>
+            <option value="en">English</option>
+            <option value="de">Deutsch</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="stylePreset">Stil Preseti</label>
+          <select id="stylePreset">
+            <option value="clean">Temiz / Kurumsal</option>
+            <option value="social">Sosyal Medya</option>
+            <option value="cinema">Sinema</option>
+          </select>
+        </div>
+        <button class="btn btn--primary" id="generateBtn">
+          Altyazı Oluştur
+        </button>
+        <p class="hint" id="generationHint">AI altyazı üretimi hazır.</p>
+      </section>
+
+      <section class="card">
+        <h2>Durum</h2>
+        <ul class="status-list" id="activityLog"></ul>
+      </section>
+
+      <section class="card card--error">
+        <h2>Hata Logları</h2>
+        <p class="muted">Panelde oluşan hatalar burada görüntülenir.</p>
+        <ul class="status-list status-list--error" id="errorLog"></ul>
+      </section>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
