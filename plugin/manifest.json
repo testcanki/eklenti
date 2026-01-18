@@ -1,0 +1,28 @@
+{
+  "manifestVersion": 5,
+  "id": "com.eklenti.ai-subtitles",
+  "name": "AI Altyazı Paneli",
+  "version": "0.1.0",
+  "host": {
+    "app": "PPRO",
+    "minVersion": "23.0.0"
+  },
+  "ui": {
+    "type": "panel",
+    "menu": {
+      "label": "AI Altyazı",
+      "enabled": true
+    },
+    "panel": {
+      "width": 360,
+      "height": 640
+    }
+  },
+  "entrypoints": [
+    {
+      "id": "main",
+      "type": "panel",
+      "mainPath": "index.html"
+    }
+  ]
+}
