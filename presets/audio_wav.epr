@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PremiereData Version="2">
+  <EncodingPreset Version="1">
+    <Name>Offline Captions Audio WAV</Name>
+    <Format>WAVE</Format>
+    <FileExtension>wav</FileExtension>
+    <VideoSettings>
+      <VideoCodec>None</VideoCodec>
+    </VideoSettings>
+    <AudioSettings>
+      <AudioCodec>PCM</AudioCodec>
+      <SampleRate>16000</SampleRate>
+      <Channels>1</Channels>
+      <BitDepth>16</BitDepth>
+    </AudioSettings>
+  </EncodingPreset>
+</PremiereData>
