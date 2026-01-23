@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Offline Captions</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Offline Captions</h1>
+      <p class="subtitle">Completely offline subtitle generator for Adobe Premiere Pro.</p>
+    </header>
+
+    <section class="controls">
+      <div class="field">
+        <label for="language">Language</label>
+        <select id="language">
+          <option value="auto">Auto</option>
+          <option value="tr">Turkish</option>
+          <option value="en">English</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="quality">Quality</label>
+        <select id="quality">
+          <option value="balanced" selected>Balanced (Base)</option>
+          <option value="fast">Fast (Tiny)</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="buttons">
+      <button id="generate" class="primary">Generate Subtitles</button>
+      <button id="open-output">Open Output Folder</button>
+      <button id="select-media">Choose Media File (Fallback)</button>
+    </section>
+
+    <section class="log-panel">
+      <h2>Progress Log</h2>
+      <div id="log" class="log"></div>
+    </section>
+  </div>
+
+  <script src="js/CSInterface.js"></script>
+  <script src="js/os_paths.js"></script>
+  <script src="js/panel.js"></script>
+</body>
+</html>
