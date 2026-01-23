@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Preset version="1.0">
+  <Name>OfflineSubtitles WAV 16k Mono</Name>
+  <Type>Audio</Type>
+  <Format>WAV</Format>
+  <AudioCodec>PCM</AudioCodec>
+  <SampleRate>16000</SampleRate>
+  <Channels>1</Channels>
+  <BitDepth>16</BitDepth>
+</Preset>
