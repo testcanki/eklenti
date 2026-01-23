@@ -1,0 +1,6 @@
+/dist/
+/engine/build-*/
+/bin/win/*.exe
+/bin/mac/*
+!/bin/mac/.gitkeep
+!/bin/win/.gitkeep

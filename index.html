@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offline Subtitle Generator</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Offline Subtitle Generator</h1>
+      <p>100% offline transcription for Adobe Premiere Pro.</p>
+    </header>
+
+    <section class="controls">
+      <label>
+        Language
+        <select id="language">
+          <option value="auto" selected>Auto</option>
+          <option value="tr">Turkish</option>
+          <option value="en">English</option>
+        </select>
+      </label>
+
+      <label>
+        Quality
+        <select id="quality">
+          <option value="balanced" selected>Balanced (base model)</option>
+          <option value="fast">Fast (tiny model)</option>
+        </select>
+      </label>
+
+      <button id="generate">Generate Subtitles</button>
+      <button id="openOutput">Open Output Folder</button>
+    </section>
+
+    <section class="log-section">
+      <h2>Progress Log</h2>
+      <div id="log"></div>
+    </section>
+  </div>
+
+  <script src="js/lib/CSInterface.js"></script>
+  <script src="js/os_paths.js"></script>
+  <script src="js/panel.js"></script>
+</body>
+</html>

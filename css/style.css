@@ -1,0 +1,78 @@
+:root {
+  color-scheme: light dark;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #1e1e1e;
+  color: #f4f4f4;
+}
+
+.container {
+  padding: 16px;
+}
+
+header h1 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+header p {
+  margin-top: 0;
+  color: #b4b4b4;
+}
+
+.controls {
+  display: grid;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+}
+
+select,
+button {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #3a3a3a;
+  background: #2d2d2d;
+  color: #f4f4f4;
+  font-size: 14px;
+}
+
+button {
+  cursor: pointer;
+  background: #4c8bf5;
+  border: none;
+  font-weight: 600;
+}
+
+button#openOutput {
+  background: #444;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.log-section {
+  margin-top: 12px;
+}
+
+#log {
+  background: #111;
+  border: 1px solid #333;
+  min-height: 220px;
+  padding: 10px;
+  overflow-y: auto;
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 12px;
+  white-space: pre-wrap;
+}
